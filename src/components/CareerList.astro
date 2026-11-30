@@ -7,10 +7,12 @@ function label(value) {
   return String(value ?? '').replace(/\n/g, ' ').replace(/\s+/g, ' ').trim();
 }
 
+const companyLabel = {
+  VERITUX: 'Veritux Consulting Network',
+};
+
 const scaleByCompany = {
-  VERITUX: 'Independent audit & risk advisory, UAE & GCC',
   KITOPI: 'Multi-country cloud kitchen & F&B group, 100+ locations across 8 countries',
-  'AFG Restaurants Sector': 'Board audit committee oversight, hospitality & F&B',
   'AL-FAISALIAH GROUP': 'Diversified Saudi conglomerate (healthcare, F&B, electronics, dairy)',
   "McDONALD'S KSA": 'National QSR franchise operations, Saudi Arabia',
   'KPMG (QATAR)': 'Big 4 internal audit & risk advisory',
@@ -22,6 +24,7 @@ const scaleByCompany = {
 <ol class="divide-y divide-slate-200 border-t border-slate-200">
   {rows.map((row) => {
     const company = label(row.company);
+    const shownCompany = companyLabel[company] || company;
     const scale = scaleByCompany[company];
     return (
       <li class="grid gap-1 py-4 sm:grid-cols-[8.5rem_1fr] sm:items-baseline sm:gap-8">
@@ -29,7 +32,7 @@ const scaleByCompany = {
         <div>
           <p class="text-base font-semibold text-slate-900">{label(row.role)}</p>
           <p class="text-sm text-slate-700">
-            {company}
+            {shownCompany}
             {scale && <span class="text-slate-500"> · {scale}</span>}
           </p>
         </div>
