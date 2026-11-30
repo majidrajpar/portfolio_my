@@ -28,6 +28,7 @@ scripts/agents/.venv
 __pycache__/
 *.py[cod]
 .eslintcache
+DECISION_LOG.md
 ROLEFORGE_AI_CONTEXT.md
 roleforge/docs/AI_CONTEXT.md
 TELEMETRY_TRACKING_PLAYBOOK.md
