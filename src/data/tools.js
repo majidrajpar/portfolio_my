@@ -184,7 +184,7 @@ export const tools = [
     title: 'Payroll Forensic Variance & Integrity Engine',
     description: '100% comparative population reconciliation across consecutive payroll registers. Detects ghost employees, duplicate IBAN collusion networks, post-termination leakage, and unapproved salary spikes.',
     category: 'Fraud & Forensics',
-    href: 'https://github.com/majidrajpar/payroll-forensic-variance-engine',
+    href: '/portfolio_my/software/',
     isLive: true,
     batch: 10,
     ml: false,

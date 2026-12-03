@@ -79,17 +79,50 @@ export const software = [
     ]
   },
   {
+    id: 'gl-outlier-engine',
+    name: 'GL Outlier Engine',
+    tagline: 'Zero-dependency, local-first Continuous Controls Monitoring (CCM) and forensic ledger audit engine in Rust.',
+    description: 'Compiled native Rust binary that scans 100% of journal entries, vendor disbursements, and purchase orders in milliseconds with zero cloud egress. Combines a low-memory streaming parser, automatic schema mapping, and operational noise dampening to isolate structuring, SoD breaches, and fuzzy duplicates.',
+    category: 'Forensic Analytics',
+    techStack: ['Rust', 'Streaming CSV Parser', 'Benford Law', 'CLI / JSON', 'Zero Cloud Egress'],
+    githubUrl: 'https://github.com/majidrajpar/gl-outlier-engine',
+    downloadUrl: 'https://github.com/majidrajpar/gl-outlier-engine/releases',
+    downloadLabel: 'Download Binary',
+    isPublic: true,
+    status: 'Production / Open Source',
+    keyFeatures: [
+      'Low-memory streaming parser evaluating multi-million row ERP and GL extracts locally with zero cloud egress',
+      'Deterministic rule engines for Nigrini-grade Benford testing, split PO structuring, SoD breaches, and fuzzy duplicate payments',
+      'Operational noise dampening and eligibility gates to prevent alert fatigue from routine business transactions',
+      'CLI executive risk summary, structured JSON output, and CI/CD exit codes for automated pipeline gating'
+    ]
+  },
+  {
+    id: 'sap-payment-watch',
+    name: 'SAP Payment Watch',
+    tagline: 'Zero-dependency Python rules engine screening contractor payment lines for suspicious patterns.',
+    description: 'Reads paid vendor lines from SAP CSV extracts (SQVI, CDS view, RFC_READ_TABLE) or OData entities using only the Python standard library. Evaluates 27 deterministic procurement and payment rules, writes an exception register and scored case queue, and flags stacked high-risk indicators.',
+    category: 'Forensic Analytics',
+    techStack: ['Python Stdlib', 'SAP ECC / S4HANA', 'OData / CSV', '27 Forensic Rules', 'MIT License'],
+    githubUrl: 'https://github.com/majidrajpar/sap-payment-watch',
+    isPublic: true,
+    status: 'Production / Open Source',
+    keyFeatures: [
+      'Zero external dependencies: runs on the Python standard library against flat CSV extracts or live SAP OData entities',
+      '27 deterministic rules covering split approvals, over-PO/over-certificate billing, early retention release, shared bank/tax IDs, and same-user entry/release',
+      'Outputs both a line-level exception register (exceptions.csv) and a weighted, prioritized case queue (cases.csv)',
+      'Includes a seeded synthetic stress-test generator (make_dirty_payments.py) scaling to 500,000+ rows with planted ground-truth cases'
+    ]
+  },
+  {
     id: 'invoice-audit-engine',
     name: 'Invoice Audit Engine',
     tagline: 'Air-gapped 100% continuous controls monitoring & invoice document audit analytics.',
-    description: 'An open-source, on-premise document audit engine for accounts payable and procurement teams. Runs 100% locally with zero cloud API dependencies to protect confidential vendor pricing. Extracts printed invoices and thermal till receipts via local OCR, reconciles 3-way line item arithmetic, flags VAT billed without a valid Tax Registration Number (TRN), and generates an executive 5-tab Excel audit register.',
+    description: 'An on-premise document audit engine for accounts payable and procurement teams. Runs 100% locally with zero cloud API dependencies to protect confidential vendor pricing. Extracts printed invoices and thermal till receipts via local OCR, reconciles 3-way line item arithmetic, flags VAT billed without a valid Tax Registration Number (TRN), and generates an executive 5-tab Excel audit register.',
     category: 'Forensic Analytics',
     techStack: ['Python', 'RapidOCR', 'OpenCV', 'ONNX Runtime', 'OpenPyXL', 'Standalone EXE'],
-    githubUrl: 'https://github.com/majidrajpar/invoice-audit-engine',
-    downloadUrl: 'https://github.com/majidrajpar/invoice-audit-engine/releases/tag/v1.0.0',
-    downloadLabel: 'Download Windows App (.exe)',
-    isPublic: true,
-    status: 'Production / Open Source',
+    isPublic: false,
+    status: 'Private / Advisory Access',
     keyFeatures: [
       '100% air-gapped on-premise execution with zero cloud telemetry or vendor pricing data leakage',
       'Three-way mathematical verification: Qty × Rate == Line Total, Sum(Lines) == Subtotal, Subtotal - Discount + Tax == Total',
@@ -104,9 +137,8 @@ export const software = [
     description: 'Replaces retrospective sample-based payroll audits with 100% comparative population reconciliation across consecutive periods. Resolves heterogeneous, uncleaned payroll registers from SAP, Oracle HCM, Workday, and legacy ERPs using deterministic fuzzy schema mapping. Deterministically flags ghost employees, post-termination salary leakage, duplicate IBAN clustering indicative of payroll clerk collusion, unapproved off-cycle salary spikes, and statutory tax discrepancies. Outputs execution telemetry alongside an automated, macro-free multi-tab Excel audit workpaper ready for Audit Committee presentation.',
     category: 'Forensic Analytics',
     techStack: ['Python', 'Pandas', 'OpenPyXL', 'Rich', 'Fuzzy Normalization', 'Deterministic Heuristics'],
-    githubUrl: 'https://github.com/majidrajpar/payroll-forensic-variance-engine',
-    isPublic: true,
-    status: 'Production / Open Source',
+    isPublic: false,
+    status: 'Private / Advisory Access',
     keyFeatures: [
       'Performs 100% comparative population reconciliation between consecutive payroll months to isolate ghost employees, unrecorded terminations, and unapproved joiners.',
       'Resolves dirty, non-standard column headers across SAP, Oracle HCM, Workday, and legacy exports using deterministic fuzzy schema normalization.',
@@ -156,9 +188,8 @@ export const software = [
     description: 'Automated forensic scanner designed for internal audit and risk management teams to uncover hidden procurement risks across high-volume ERP transaction data. Detects potential shell vendors, employee-vendor address conflicts, bank account alterations, and split-invoice purchase order circumventions.',
     category: 'Forensic Analytics',
     techStack: ['Python', 'Pandas', 'Scikit-Learn', 'Fuzzy Matching'],
-    githubUrl: 'https://github.com/majidrajpar/thirdeye-vendor-risk',
-    isPublic: true,
-    status: 'Production / Open Source',
+    isPublic: false,
+    status: 'Private / Advisory Access',
     keyFeatures: [
       'Automated cross-matching between vendor master records and payroll databases',
       'Segregation of duties (SOD) conflict discovery in requisition-to-check workflows',
