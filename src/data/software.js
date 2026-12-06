@@ -115,6 +115,23 @@ export const software = [
     ]
   },
   {
+    id: 'itgc-audit-engine',
+    name: 'ITGC Audit Engine',
+    tagline: 'Local-first IT General Controls (ITGC) automated testing engine and board-ready Excel workpaper generator.',
+    description: 'Runs 100% population testing across 9 core SOX/PCAOB ITGC controls covering Access to Programs & Data, Change Management, and Computer Operations. Features a sectioned web workbench with per-dataset upload tabs, pre-flight IPE validation with SHA-256 hashing and schema-drift self-healing, and outputs a multi-tab Excel workpaper with 4 native board-pack charts. Unuploaded datasets are cleanly excluded and documented as Data was not provided.',
+    category: 'Forensic Analytics',
+    techStack: ['Python', 'FastAPI', 'Pandas', 'OpenPyXL', 'Docker', 'MIT License'],
+    githubUrl: 'https://github.com/majidrajpar/itgc-audit-engine',
+    isPublic: true,
+    status: 'Production / Open Source',
+    keyFeatures: [
+      '9 deterministic ITGC controls (APD-01 to CO-01) with operational-reality guards for rehires, garden leave, break-glass accounts, standard changes, CI/CD service principals, and monitoring bots',
+      'Pre-flight IPE gate computing SHA-256 file hashes, auto-healing common enterprise column aliases, quarantining malformed keys, and defending against Excel formula injection',
+      'Generates a board-ready Excel workpaper with Executive_Summary, 4 native charts, Control_Matrix hyperlinks, IPE_Check, and per-control exception tabs with management remediation columns',
+      'Dockerized one-command local launch (start.ps1 / start.sh) with immediate cleanup of uploaded CSVs and a 50-hypothesis dirty-data verification suite'
+    ]
+  },
+  {
     id: 'invoice-audit-engine',
     name: 'Invoice Audit Engine',
     tagline: 'Air-gapped 100% continuous controls monitoring & invoice document audit analytics.',
