@@ -149,6 +149,39 @@ export const software = [
     ]
   },
   {
+    id: 'clothing-pos-returns',
+    name: 'Retail POS Returns Risk Engine',
+    tagline: 'Machine-learning and rules-based POS return and refund risk scoring pipeline with board-ready Excel audit workpapers.',
+    description: 'Scores 100% of retail POS return lines using prior SKU-size return history, customer return behavior, and tender patterns with a strict 14-day temporal embargo to prevent data leakage. Reconciles dirty, unlabelled till extracts (separating scored lines from quarantined rejects) and generates an executive Excel audit workpaper with store-level charts and remediation columns.',
+    category: 'Forensic Analytics',
+    techStack: ['Python', 'Scikit-Learn', 'Pandas', 'OpenPyXL', 'MIT License'],
+    githubUrl: 'https://github.com/majidrajpar/clothing-pos-returns',
+    isPublic: true,
+    status: 'Production / Open Source',
+    keyFeatures: [
+      'Trains and evaluates return-risk scoring on 57,000+ transaction lines with 14-day temporal embargo and guest-history isolation (top-decile return rate 42.0% vs 16.2% baseline)',
+      'Reconciles dirty unlabelled till extracts cleanly into scored risk queues and quarantined reject registers with AED exposure quantification',
+      'Generates a board-ready Excel workpaper (Executive_Summary with 2 native charts + Risk_Queue with formula-injection defense and remediation columns)',
+      'Verified by an 18-hypothesis falsifiable test suite covering temporal leakage, reconciliation, charts, and adversarial payloads'
+    ]
+  },
+  {
+    id: 'model-risk-management',
+    name: 'Model Risk Management (MRM) Starter Kit',
+    tagline: 'SR 11-7 and Board-aligned 17-sheet Model Risk Management Excel governance workbook and automated builder.',
+    description: 'A structured, macro-free Model Risk Management governance framework built for Audit Committees, CROs, and Heads of AI/Data Governance. Automates generation of a 17-sheet workbook containing 1,526 live formulas across model inventory, materiality and complexity risk tiering, independent validation tracking, findings remediation, change logs, and an executive dashboard.',
+    category: 'Governance & Risk',
+    techStack: ['Python', 'OpenPyXL', 'SR 11-7', 'Board Governance', '1,526 Live Formulas'],
+    isPublic: false,
+    status: 'Private / Advisory Access',
+    keyFeatures: [
+      '17 interconnected sheets covering Mandate, Model Inventory, Risk Tiering, Validations, Findings, Changes, Limitations, Monitoring, RACI, Policy, and Annual Plan',
+      '1,526 auditable Excel formulas with 10 named parameters (materiality/complexity weights, tier cutoffs, residual risk matrix) and 3 executive dashboard charts',
+      'Zero external dependencies or macros: cleanly auditable and ready for Audit Committee presentation or regulatory inspection',
+      'Reproducible Python builder (build_mrm.py) driven by structured JSON governance definitions'
+    ]
+  },
+  {
     id: 'invoice-audit-engine',
     name: 'Invoice Audit Engine',
     tagline: 'Air-gapped 100% continuous controls monitoring & invoice document audit analytics.',
