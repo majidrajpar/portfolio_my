@@ -132,6 +132,23 @@ export const software = [
     ]
   },
   {
+    id: 'vendor-screener',
+    name: 'Vendor Master & Related-Party Screener',
+    tagline: 'Air-gapped vendor master hygiene, employee-vendor collusion, and local sanctions screening engine.',
+    description: 'Screens 100% of ERP vendor master records locally with zero cloud egress across 4 core controls: Employee-Vendor Collusion (VM-01), Shell & Split-Vendor Clustering with 15-digit UAE TRN validation (VM-02), Local Sanctions & Watchlist Screening (VM-03), and Vendor Master Governance (VM-04). Includes a dark-rail tabbed web workbench, schema-drift self-healing, and outputs a board-ready Excel workpaper with 4 native charts.',
+    category: 'Forensic Analytics',
+    techStack: ['Python', 'FastAPI', 'Pandas', 'OpenPyXL', 'Docker', 'MIT License'],
+    githubUrl: 'https://github.com/majidrajpar/vendor-screener',
+    isPublic: true,
+    status: 'Production / Open Source',
+    keyFeatures: [
+      'Cross-joins ERP vendor master against HR employee master to flag exact IBAN/phone/national ID collusion and fuzzy name/address matches',
+      'Detects shell and split-vendor clusters sharing IBANs, TRNs, phones, or addresses, personal free-mail B2B domains, invalid 15-digit UAE TRNs, and expired trade licenses',
+      'Air-gapped exact and fuzzy screening against locally supplied OFAC, UN, or UAE EOCN watchlists, plus dormant-vendor bank-change governance',
+      'Dockerized local workbench with pre-flight SHA-256 IPE checks, formula-injection defense, 40-hypothesis verification suite, and 4 native Excel board-pack charts'
+    ]
+  },
+  {
     id: 'invoice-audit-engine',
     name: 'Invoice Audit Engine',
     tagline: 'Air-gapped 100% continuous controls monitoring & invoice document audit analytics.',
