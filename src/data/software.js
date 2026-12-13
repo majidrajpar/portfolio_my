@@ -117,6 +117,91 @@ export const software = [
   {
     id: 'itgc-audit-engine',
     name: 'ITGC Audit Engine',
+    tagline: 'Local-first ITGC automated testing engine and board-ready Excel workpaper generator.',
+    description: 'Upload available CSV extracts by domain in the local FastAPI workbench or run via CLI to execute 100% population tests across 9 core ITGC controls (Access to Programs & Data, Change Management, and Computer Operations). Generates a board-ready Excel workpaper with IPE SHA-256 hashes, schema-drift healing logs, and 4 native charts.',
+    category: 'Forensic Analytics',
+    techStack: ['Python', 'FastAPI', 'OpenPyXL', 'Docker', '9 ITGC Controls', 'MIT License'],
+    githubUrl: 'https://github.com/majidrajpar/itgc-audit-engine',
+    isPublic: true,
+    status: 'Production / Open Source',
+    keyFeatures: [
+      '100% population testing across 9 controls (APD-01..05, CM-01..03, CO-01) with operational-reality guards for rehires, CI/CD principals, and monitoring bots',
+      'Missing input CSVs are explicitly documented as NOT_TESTED rather than silently passing or crashing',
+      'IPE integrity layer with 16-char SHA-256 file hashes, enterprise header alias auto-mapping, blank-key row quarantine, and Excel formula-injection defense',
+      'Multi-tab Excel workpaper with Executive_Summary (4 native charts), hyperlinked Control_Matrix, and per-control exception registers'
+    ]
+  },
+  {
+    id: 'vendor-screener',
+    name: 'Vendor Master & Related-Party Screener',
+    tagline: 'Local-first vendor master and related-party screener with air-gapped sanctions checks.',
+    description: 'Automated 100%-population CCM workbench screening ERP vendor master files against HR payroll directories, air-gapped local OFAC/UN/UAE EOCN sanctions watchlists, and master-data change logs. Replaces manual 20-vendor sample checks with repeatable screening and board-ready Excel workpapers.',
+    category: 'Forensic Analytics',
+    techStack: ['Python', 'FastAPI', 'OpenPyXL', 'Docker', 'Air-Gapped Sanctions', 'MIT License'],
+    githubUrl: 'https://github.com/majidrajpar/vendor-screener',
+    isPublic: true,
+    status: 'Production / Open Source',
+    keyFeatures: [
+      '4 automated control modules: employee-vendor collusion (VM-01), shell/clustering & UAE 15-digit TRN checks (VM-02), local OFAC/UN/UAE EOCN sanctions (VM-03), and master-data governance (VM-04)',
+      'Exact IBAN, phone, and national ID matching combined with >=85% fuzzy name and address screening',
+      'Pre-flight IPE hashing, resilient CSV encoding fallback, enterprise header alias mapping, and blank-key row quarantine',
+      'Executive Excel workpaper with 4 native charts, hyperlinked Control_Matrix, and formula-injection neutralization'
+    ]
+  },
+  {
+    id: 'clothing-pos-returns',
+    name: 'Retail POS Returns & Refund Risk Pipeline',
+    tagline: 'ML and CCM pipeline for detecting apparel return abuse, size-bracketing, and till anomalies.',
+    description: 'End-to-end retail POS returns risk scoring pipeline built for multi-mall apparel operations. Combines temporally embargoed HistGradientBoosting modeling, Benjamini-Hochberg hypothesis testing, dirty till-export quarantine, and automated board-ready Excel audit workpapers.',
+    category: 'Forensic Analytics',
+    techStack: ['Python', 'Scikit-Learn', 'HistGradientBoosting', 'OpenPyXL', 'MIT License'],
+    githubUrl: 'https://github.com/majidrajpar/clothing-pos-returns',
+    isPublic: true,
+    status: 'Production / Open Source',
+    keyFeatures: [
+      'Temporally embargoed discovery, train, validation, and test folds separated by 14-day return-window gaps to prevent data leakage',
+      'Quarantines unscoreable till export dirt (voids, duplicates, staff sales, mixed dates, negative quantities) with exact row reconciliation',
+      'Generates a board-ready Excel workpaper with Executive_Summary charts and a prioritized Risk_Queue with formula-injection defense',
+      'Backed by an 18-test falsifiable verification suite covering embargo discipline, model lift, and reconciliation'
+    ]
+  },
+  {
+    id: 'inventory-audit',
+    name: 'Inventory Audit',
+    tagline: 'Local inventory audit of Excel stock and movement sheets with column mapping and fileable workpapers.',
+    description: 'Local CLI and localhost web workbench for reviewing Excel stock-on-hand and inventory-movement workbooks. Runs 12 deterministic inventory tests, builds an item-location movement bridge, and writes a structured multi-sheet Excel workpaper with explicit scope and disposition tracking.',
+    category: 'Fieldwork Workbench',
+    techStack: ['Python', 'Excel (.xlsx/.xlsm)', 'Localhost UI', '12 Inventory Tests', 'MIT License'],
+    githubUrl: 'https://github.com/majidrajpar/inventory-audit',
+    isPublic: true,
+    status: 'Production / Open Source',
+    keyFeatures: [
+      '12 deterministic tests covering negative QOH, extended-value arithmetic, orphan stock/movements, multi-cost items, wash movements, and month-end spikes',
+      'Separates lines received, lines not run (missing required fields), lines tested, and flags without treating unrun rows as clean',
+      'Localhost column-mapping web UI and folder-mode CLI producing Cover, Populations, Flags, Bridge, Month-end, and Not run tabs',
+      'Explicitly documents out-of-scope procedures (physical count attendance, ledger tie-out, NRV, cutoff) in the workpaper'
+    ]
+  },
+  {
+    id: 'caats',
+    name: 'CAAT Payment Tests',
+    tagline: 'Reusable Python Computer-Assisted Audit Techniques (CAATs) library with sector rule packs.',
+    description: 'Local Streamlit workbench and CLI running reusable payment audit rules across CSV and Excel extracts. Ships with General, Restaurant, and Construction rule packs and exports a 6-sheet review workbook with coverage tracking and a clean-sample control check.',
+    category: 'Fieldwork Workbench',
+    techStack: ['Python', 'Streamlit', 'CLI', 'Excel Workpapers', 'MIT License'],
+    githubUrl: 'https://github.com/majidrajpar/caats',
+    isPublic: true,
+    status: 'Production / Open Source',
+    keyFeatures: [
+      'Sector-specific rule packs: General (duplicates, splits, weekend/round-sum, shared bank), Restaurant (multi-outlet suppliers, petty-limit repeats), and Construction (over-certificate, retention diversion)',
+      'Coverage sheet records exactly which rules ran based on mapped columns so unmapped fields never generate false blanks',
+      'Exports a 6-sheet Excel workbook (Run, Summary, Coverage, Exceptions, Clean sample, Source) with blank reviewer dispositions',
+      'Includes a fixed clean-sample pull (default 25 lines) to check what deterministic rules miss'
+    ]
+  },
+  {
+    id: 'itgc-audit-engine',
+    name: 'ITGC Audit Engine',
     tagline: 'Local-first IT General Controls (ITGC) automated testing engine and board-ready Excel workpaper generator.',
     description: 'Runs 100% population testing across 9 core SOX/PCAOB ITGC controls covering Access to Programs & Data, Change Management, and Computer Operations. Features a sectioned web workbench with per-dataset upload tabs, pre-flight IPE validation with SHA-256 hashing and schema-drift self-healing, and outputs a multi-tab Excel workpaper with 4 native board-pack charts. Unuploaded datasets are cleanly excluded and documented as Data was not provided.',
     category: 'Forensic Analytics',
