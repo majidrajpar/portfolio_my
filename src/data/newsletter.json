@@ -1,5 +1,10 @@
 [
   {
+    "title": "The False-Positive Tax in AI Audit Automation (533,009-Row SAP Benchmark)",
+    "tag": "Data & Analytics",
+    "tagColor": "text-emerald-400 bg-emerald-500/10 border-emerald-500/20"
+  },
+  {
     "title": "When Standard Security Controls Are Outpaced by Modern Threats",
     "tag": "Audit & Risk",
     "tagColor": "text-blue-400 bg-blue-500/10 border-blue-500/20"
@@ -8,10 +13,5 @@
     "title": "How an Internal Audit Dashboard Should Actually Be Built",
     "tag": "Board Advisory",
     "tagColor": "text-blue-400 bg-blue-500/10 border-blue-500/20"
-  },
-  {
-    "title": "Common Frauds in Customer Collections and Clearing",
-    "tag": "Fraud Forensics",
-    "tagColor": "text-red-400 bg-red-500/10 border-red-500/20"
   }
 ]
