@@ -115,57 +115,6 @@ export const software = [
     ]
   },
   {
-    id: 'itgc-audit-engine',
-    name: 'ITGC Audit Engine',
-    tagline: 'Local-first ITGC automated testing engine and board-ready Excel workpaper generator.',
-    description: 'Upload available CSV extracts by domain in the local FastAPI workbench or run via CLI to execute 100% population tests across 9 core ITGC controls (Access to Programs & Data, Change Management, and Computer Operations). Generates a board-ready Excel workpaper with IPE SHA-256 hashes, schema-drift healing logs, and 4 native charts.',
-    category: 'Forensic Analytics',
-    techStack: ['Python', 'FastAPI', 'OpenPyXL', 'Docker', '9 ITGC Controls', 'MIT License'],
-    githubUrl: 'https://github.com/majidrajpar/itgc-audit-engine',
-    isPublic: true,
-    status: 'Production / Open Source',
-    keyFeatures: [
-      '100% population testing across 9 controls (APD-01..05, CM-01..03, CO-01) with operational-reality guards for rehires, CI/CD principals, and monitoring bots',
-      'Missing input CSVs are explicitly documented as NOT_TESTED rather than silently passing or crashing',
-      'IPE integrity layer with 16-char SHA-256 file hashes, enterprise header alias auto-mapping, blank-key row quarantine, and Excel formula-injection defense',
-      'Multi-tab Excel workpaper with Executive_Summary (4 native charts), hyperlinked Control_Matrix, and per-control exception registers'
-    ]
-  },
-  {
-    id: 'vendor-screener',
-    name: 'Vendor Master & Related-Party Screener',
-    tagline: 'Local-first vendor master and related-party screener with air-gapped sanctions checks.',
-    description: 'Automated 100%-population CCM workbench screening ERP vendor master files against HR payroll directories, air-gapped local OFAC/UN/UAE EOCN sanctions watchlists, and master-data change logs. Replaces manual 20-vendor sample checks with repeatable screening and board-ready Excel workpapers.',
-    category: 'Forensic Analytics',
-    techStack: ['Python', 'FastAPI', 'OpenPyXL', 'Docker', 'Air-Gapped Sanctions', 'MIT License'],
-    githubUrl: 'https://github.com/majidrajpar/vendor-screener',
-    isPublic: true,
-    status: 'Production / Open Source',
-    keyFeatures: [
-      '4 automated control modules: employee-vendor collusion (VM-01), shell/clustering & UAE 15-digit TRN checks (VM-02), local OFAC/UN/UAE EOCN sanctions (VM-03), and master-data governance (VM-04)',
-      'Exact IBAN, phone, and national ID matching combined with >=85% fuzzy name and address screening',
-      'Pre-flight IPE hashing, resilient CSV encoding fallback, enterprise header alias mapping, and blank-key row quarantine',
-      'Executive Excel workpaper with 4 native charts, hyperlinked Control_Matrix, and formula-injection neutralization'
-    ]
-  },
-  {
-    id: 'clothing-pos-returns',
-    name: 'Retail POS Returns & Refund Risk Pipeline',
-    tagline: 'ML and CCM pipeline for detecting apparel return abuse, size-bracketing, and till anomalies.',
-    description: 'End-to-end retail POS returns risk scoring pipeline built for multi-mall apparel operations. Combines temporally embargoed HistGradientBoosting modeling, Benjamini-Hochberg hypothesis testing, dirty till-export quarantine, and automated board-ready Excel audit workpapers.',
-    category: 'Forensic Analytics',
-    techStack: ['Python', 'Scikit-Learn', 'HistGradientBoosting', 'OpenPyXL', 'MIT License'],
-    githubUrl: 'https://github.com/majidrajpar/clothing-pos-returns',
-    isPublic: true,
-    status: 'Production / Open Source',
-    keyFeatures: [
-      'Temporally embargoed discovery, train, validation, and test folds separated by 14-day return-window gaps to prevent data leakage',
-      'Quarantines unscoreable till export dirt (voids, duplicates, staff sales, mixed dates, negative quantities) with exact row reconciliation',
-      'Generates a board-ready Excel workpaper with Executive_Summary charts and a prioritized Risk_Queue with formula-injection defense',
-      'Backed by an 18-test falsifiable verification suite covering embargo discipline, model lift, and reconciliation'
-    ]
-  },
-  {
     id: 'inventory-audit',
     name: 'Inventory Audit',
     tagline: 'Local inventory audit of Excel stock and movement sheets with column mapping and fileable workpapers.',
