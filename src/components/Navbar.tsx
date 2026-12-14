@@ -24,7 +24,6 @@ const Navbar = ({ initialPath = '' }) => {
     { label: 'Resources', desc: 'Models, manuals, and licenses', href: `${baseUrl}resources/` },
     { label: 'Builds', desc: 'Custom software & prototypes', href: `${baseUrl}software/` },
     { label: 'RoleForge', desc: 'Agentic audit triage benchmark trace', href: `${baseUrl}roleforge/` },
-    { label: 'Books', desc: 'Governance publications & monographs', href: 'https://www.amazon.com/s?k=Majid+Mumtaz' },
     {
       label: 'The Audit Signal',
       desc: 'LinkedIn assurance newsletter',
