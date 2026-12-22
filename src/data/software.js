@@ -349,5 +349,39 @@ export const software = [
       'Direct integration with AuditDesk fieldwork working paper pipelines',
       'Available under confidential retained advisory engagements and enterprise advisory'
     ]
+  },
+  {
+    id: 'local-pdf-editor',
+    name: 'Local PDF Editor',
+    tagline: '100% offline browser-based PDF editor for redaction, signing, and page reordering.',
+    description: 'A zero-egress, client-side PDF editor powered by pdf-lib and pdfjs-dist. Enables auditors and legal teams to reorder, rotate, or delete pages, draw opaque black redaction boxes, add text overlays, and embed PNG signatures entirely in the browser with zero external network requests.',
+    category: 'Compliance & Ethics',
+    techStack: ['JavaScript', 'pdf-lib', 'pdfjs-dist', 'Zero Cloud Egress', 'MIT License'],
+    githubUrl: 'https://github.com/majidrajpar/local-pdf-editor',
+    isPublic: true,
+    status: 'Production / Open Source',
+    keyFeatures: [
+      'Page navigation, reordering (move up / move down), 90-degree rotation, and deletion',
+      'Opaque black redaction boxes and configurable text overlays for workpaper sanitization',
+      'Draw and embed PNG signatures locally without uploading sensitive documents',
+      'Exports edited PDFs directly in-browser with zero external network requests'
+    ]
+  },
+  {
+    id: 'local-utilities',
+    name: 'Local Utilities Suite',
+    tagline: 'Five zero-dependency, local-first utility apps for PDFs, subscriptions, receipts, and follow-ups.',
+    description: 'A self-contained local web dashboard bundling five privacy-first utilities: PDF merge/split/metadata stripping (local-pdf-utility), bank/card CSV recurring charge & price-hike auditing (sub-auditor), receipt normalization (receipt-normalizer), timezone matching (tz-matcher), and a SQLite follow-up tracker (followup-tracker).',
+    category: 'Fieldwork Workbench',
+    techStack: ['HTML / JS', 'Python', 'SQLite', 'Zero Cloud Egress', 'MIT License'],
+    githubUrl: 'https://github.com/majidrajpar/local-utilities',
+    isPublic: true,
+    status: 'Production / Open Source',
+    keyFeatures: [
+      'local-pdf-utility: merge, split, extract pages, and strip metadata from PDFs in-browser',
+      'sub-auditor: audit bank and card CSV exports for recurring charges and silent price hikes',
+      'receipt-normalizer: extract date, merchant, tax, and total from receipts into standardized CSV',
+      'followup-tracker: track who owes whom what, and by when, in a local SQLite database'
+    ]
   }
 ];

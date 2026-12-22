@@ -11,6 +11,7 @@
     "build": "npm run audit:gate && node scripts/init-db.mjs && astro build",
     "preview": "astro preview",
     "lint": "eslint . --cache",
+    "test": "node tests/document-comparator.test.js",
     "db:init": "node scripts/init-db.mjs",
     "db:check": "node scripts/check-db.mjs"
   },
