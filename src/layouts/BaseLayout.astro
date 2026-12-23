@@ -12,7 +12,7 @@ interface Props {
 
 const {
   title,
-  description = 'Strategic Audit Advisory with 20+ years finding the operational and governance gaps businesses have not priced yet. Fraud detection, board-grade assurance, and audit functions that actually protect capital.',
+  description = 'Director / Head of Internal Audit (ICFR, ERM & GRC) based in Dubai, UAE (Golden Visa). 21 years across Big 4 (EY, KPMG) and GCC industry leadership.',
   ogImage,
   robots,
 } = Astro.props;
@@ -49,7 +49,7 @@ const schemaImage = new URL(`${baseUrl}images/projects/finance-dashboard/executi
   <meta property="og:title" content={title} />
   <meta property="og:description" content={description} />
   <meta property="og:image" content={resolvedOgImage} />
-  <meta property="og:site_name" content="Majid Mumtaz | Strategic Audit Advisory" />
+  <meta property="og:site_name" content="Majid Mumtaz | Director / Head of Internal Audit" />
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
@@ -70,23 +70,24 @@ const schemaImage = new URL(`${baseUrl}images/projects/finance-dashboard/executi
         "name": "Majid Mumtaz",
         "givenName": "Majid",
         "familyName": "Mumtaz",
-        "jobTitle": "Director of Internal Audit & Risk Advisory",
+        "jobTitle": "Director / Head of Internal Audit | ICFR, ERM & GRC",
         "url": siteRootUrl,
         "image": schemaImage,
         "email": "mailto:majidrajpar@gmail.com",
-        "description": "Director of Internal Audit and Risk Advisory with 21 years across Big 4 and GCC industry leadership. CIA, ACA, FCCA. Published in ACCA Accounting & Business, IIA, GRC Report, Consultancy ME, and Corporate Compliance Insights.",
+        "description": "Director / Head of Internal Audit with 21 years across Big 4 (EY, KPMG) and GCC industry leadership (Kitopi, Al-Faisaliah Group, McDonald's KSA). CIA, ACA, FCCA. Published in ACCA Accounting & Business, IIA, GRC Report, Consultancy ME, and Corporate Compliance Insights.",
         "knowsAbout": [
           "Internal Audit",
-          "Fraud Detection",
-          "Forensic Analytics",
-          "IPO Readiness",
-          "Board Governance",
+          "ICFR (COSO 2013)",
           "COSO ERM",
-          "ICOFR",
-          "Risk Management",
+          "Combined Assurance",
+          "Board Governance",
           "Continuous Controls Monitoring (CCM)",
-          "Tadawul Nomu Corporate Governance",
-          "UAE SCA Regulatory Compliance",
+          "AI Governance & Audit Analytics",
+          "Third-Party Risk Management (TPRM)",
+          "Information Security & Cybersecurity Assurance",
+          "QAIP (Generally Conforms)",
+          "E-Commerce, F&B, FMCG, Retail & Real Estate Controls",
+          "UAE SCA & Saudi CMA Governance",
           "Global Internal Audit Standards (GIAS 2024)"
         ],
         "hasCredential": ["CIA", "ACA", "FCCA", "GRCP", "GRCA", "COSO ERM Certified"],
@@ -99,26 +100,6 @@ const schemaImage = new URL(`${baseUrl}images/projects/finance-dashboard/executi
           "https://www.linkedin.com/in/majid-m-4b097118/",
           "https://veritux.com/consultants/majid-mumtaz/"
         ]
-      },
-      {
-        "@type": "ProfessionalService",
-        "@id": `${siteRootUrl}#service`,
-        "name": "Majid Mumtaz Strategic Audit & GRC Advisory",
-        "url": siteRootUrl,
-        "image": schemaImage,
-        "description": "Director of Internal Audit and Risk Advisory. Internal audit, continuous controls monitoring, and pre-IPO ICFR assurance across the UAE and GCC.",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Dubai",
-          "addressCountry": "AE"
-        },
-        "areaServed": [
-          { "@type": "Country", "name": "United Arab Emirates" },
-          { "@type": "Country", "name": "Saudi Arabia" },
-          { "@type": "AdministrativeArea", "name": "Gulf Cooperation Council (GCC)" }
-        ],
-        "founder": { "@id": `${siteRootUrl}#person` },
-        "priceRange": "$$$$"
       }
     ]
   })} />
@@ -162,10 +143,10 @@ const schemaImage = new URL(`${baseUrl}images/projects/finance-dashboard/executi
       <div class="grid grid-cols-1 gap-10 md:grid-cols-3">
         <div>
           <p class="text-xs font-medium uppercase tracking-widest text-slate-500">Majid Mumtaz</p>
-          <p class="mt-3 max-w-sm text-sm leading-6 text-slate-600">Continuous controls monitoring, internal audit, and board assurance.</p>
+          <p class="mt-3 max-w-sm text-sm leading-6 text-slate-600">Director / Head of Internal Audit covering ICFR, ERM, GRC, and continuous controls monitoring.</p>
           <ul class="mt-4 space-y-2 text-sm font-semibold text-slate-900">
             <li><a href="mailto:majidrajpar@gmail.com" class="underline underline-offset-4">majidrajpar@gmail.com</a></li>
-            <li>Dubai</li>
+            <li>Dubai, UAE (Golden Visa)</li>
             <li><a href={`${baseUrl}cv/Majid_Mumtaz_Internal_Audit_Director.pdf`} download class="underline underline-offset-4">CV</a></li>
           </ul>
         </div>
