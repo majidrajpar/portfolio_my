@@ -603,5 +603,28 @@
     "isFree": false,
     "gumroadUrl": "https://majidmumtaz.gumroad.com/l/gias-2024-report-evaluation-matrix",
     "gumroadLabel": "Commercial License ($99 / $249)"
+  },
+  {
+    "id": "doc-043",
+    "filename": "ISO_27000_Auditor_Checklist.pdf",
+    "title": "ISO 27000 Auditor Diagnostic Checklist",
+    "description": "8-page landscape diagnostic checklist for internal, finance, and operations auditors reviewing ISO 27000 and information security readiness without deep technical cybersecurity knowledge. Covers 50 plain-English checks across 10 domains (scope, policies, risk, people, access, vendors and third-party risk, physical, IT safety basics, incidents, and independent review), a 23-term jargon translator, polite pushback phrases, 7 stop-and-escalate specialist triggers, and a 1-page summary scorecard.",
+    "category": "Audit Guides",
+    "size": "471 KB",
+    "pages": 8,
+    "date": "2026-12-27",
+    "downloadLabel": "Download Free PDF Checklist",
+    "tags": [
+      "ISO 27000",
+      "ISO 27001",
+      "Internal Audit",
+      "TPRM",
+      "Diagnostic Checklist",
+      "Information Security"
+    ],
+    "fileFormat": "PDF",
+    "fileSize": "471 KB",
+    "downloadUrl": "/downloads/ISO_27000_Auditor_Checklist.pdf",
+    "isFree": true
   }
 ]
