@@ -21,7 +21,7 @@ const Navbar = ({ initialPath = '' }) => {
 
   const shelfItems: ShelfItem[] = [
     { label: 'Field notes', desc: 'Fieldwork notes and commentary', href: `${baseUrl}trench-series/` },
-    { label: 'Resources', desc: 'Models, manuals, and licenses', href: `${baseUrl}resources/` },
+    { label: 'Resources', desc: 'Models, checklists, and guides', href: `${baseUrl}resources/` },
     { label: 'Builds', desc: 'Custom software & prototypes', href: `${baseUrl}software/` },
     { label: 'RoleForge', desc: 'Agentic audit triage benchmark trace', href: `${baseUrl}roleforge/` },
     {

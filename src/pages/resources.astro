@@ -7,111 +7,13 @@ const base = import.meta.env.BASE_URL;
 
 const categories = ['All', ...new Set((documents as any[]).map((d: any) => d.category))];
 
-const commercialBundles = [
-  {
-    id: 'bundle-sca-brokerage',
-    badge: 'Capital Markets & SCA Category 1 & 5',
-    format: '3 Unlocked .XLSX · 6 Word Manuals · 5 Tech Specs',
-    title: 'UAE SCA Financial Brokerage Compliance & CCM Suite',
-    price: '$249 / $499',
-    summary:
-      'Turnkey regulatory compliance, client money segregation, and continuous controls monitoring (CCM) architecture for UAE Securities and Commodities Authority (SCA) Category 1 (OTC Derivatives & Spot FX) and Category 5 licensed brokers. Includes 3 macro-free Excel models (Daily Segregation Recon, Appropriateness Scoring Engine, Approved Persons Register), 6 board manuals, and automated SQL/Flink streaming specs.',
-    gumroadUrl: 'https://majidmumtaz.gumroad.com/l/uae-sca-brokerage-compliance-suite',
-    gumroadLabel: 'License Brokerage Suite ($249 / $499)',
-    overviewFile: 'SCA_Brokerage_Compliance_Architecture_Overview.md',
-    featured: true,
-  },
-  {
-    id: 'vault-master',
-    badge: 'All-Access Master Vault · 5-in-1 Collection',
-    format: '61 Unlocked Files across 5 Specialized Domains',
-    title: 'All-Access Enterprise Audit & Risk Master Vault',
-    price: '$349 / $499',
-    summary:
-      'The complete executive collection combining all 5 specialized governance suites: Cloud Kitchen ERM + CCM, CAE GIAS 2024 OS, GCC Pre-IPO ICFR Kit, 60-Minute AP Forensic Triage, and FMCG Logistics Master RCM. Perpetual internal team deployment ($349) or global multi-client commercial advisory rights ($499) with 90-min executive consultation.',
-    gumroadUrl: 'https://majidmumtaz.gumroad.com/l/master-audit-risk-vault',
-    gumroadLabel: 'License Master Vault ($349 / $499)',
-    overviewFile: 'Master_Enterprise_Audit_Risk_Vault_Overview.md',
-    featured: true,
-  },
-  {
-    id: 'suite-erm-ccm',
-    badge: 'Flagship 18-File Programme',
-    format: '7 Unlocked .XLSX · 7 .DOCX · 4 Guides',
-    title: 'Cloud Kitchen & Multi-Brand F&B ERM + CCM Suite',
-    price: '$169 / $399',
-    summary:
-      'Complete white-label Enterprise Risk Management and 100% population Continuous Controls Monitoring (CCM) architecture. Connects delivery aggregator remittance reconciliation (FI-002), recipe BOM yields (OP-003), and unannounced kitchen line walks directly to EBITDA defense.',
-    gumroadUrl: 'https://majidmumtaz.gumroad.com/l/erm-ccm-suite',
-    gumroadLabel: 'License Suite ($169 / $399)',
-    internalUrl: `${base}software/`,
-    internalLabel: 'Full 18-File Inventory',
-    overviewFile: 'Cloud_Kitchen_ERM_CCM_Suite_Overview.md',
-    featured: true,
-  },
-  {
-    id: 'bundle-cae-gias',
-    badge: 'CAE & Board Governance',
-    format: 'Unlocked 6-Tab .XLSX + 6 Reference PDFs',
-    title: 'CAE Governance, GIAS 2024 & Audit Committee OS',
-    price: '$99 / $249',
-    summary:
-      'Built around the unlocked 6-sheet GIAS 2024 Internal Audit Report Evaluation Matrix (.xlsx) with deterministic report issuance gates, paired with the 1-Page Audit Committee Executive Summary, Pack Quality Checklist, IA Setup Blueprint, and QAIP 2025 framework.',
-    gumroadUrl: 'https://majidmumtaz.gumroad.com/l/cae-gias-2024-os',
-    gumroadLabel: 'License CAE & GIAS Kit ($99 / $249)',
-    internalUrl: `${base}tools/iia-standards-readiness/`,
-    internalLabel: 'GIAS 2024 Matrix & Schema',
-    overviewFile: 'GIAS_2024_Report_Evaluation_Matrix_Overview.md',
-    featured: false,
-  },
-  {
-    id: 'bundle-ipo-icfr',
-    badge: 'Pre-Listing & SOX 404',
-    format: 'Unlocked Policy .DOCX + 4 Implementation Guides',
-    title: 'GCC Pre-IPO, SOX 404 (ICFR) & Regulatory Readiness Kit',
-    price: '$99 / $299',
-    summary:
-      'Combines the board-grade Quantitative Risk Appetite Policy Template (.docx) with the 35-page SOX 404 / ICFR Implementation Manual, 6-Phase IPO Readiness Checklist, KSA PDPL Multi-Channel Compliance Matrix, and GCC ESG Readiness Diagnostic.',
-    gumroadUrl: 'https://majidmumtaz.gumroad.com/l/gcc-ipo-icfr-kit',
-    gumroadLabel: 'License IPO & ICFR Kit ($99 / $299)',
-    overviewFile: 'Risk_Appetite_Policy_IPO_Template_Overview.md',
-    featured: false,
-  },
-  {
-    id: 'bundle-forensic-ap',
-    badge: 'Forensics & Disbursement Triage',
-    format: 'Unlocked 8-Section .DOCX + 4 Fieldwork Guides',
-    title: 'Forensic Investigation, AP Triage & Fraud Arsenal',
-    price: '$89 / $219',
-    summary:
-      'Includes the unlocked 8-section Forensic Investigation & Intelligence Report Template (.docx) with Benford’s Law tables, Fraud Diamond & root-cause operational diagnostics, and chain-of-custody logs, plus the 60-Minute AP Fraud Finder and 51-page Fraud Prevention Guide.',
-    gumroadUrl: 'https://majidmumtaz.gumroad.com/l/forensic-ap-triage-kit',
-    gumroadLabel: 'License Forensic & AP Kit ($89 / $219)',
-    overviewFile: 'Forensic_Investigation_Report_Template_Overview.md',
-    featured: false,
-  },
-  {
-    id: 'bundle-ops-vendor',
-    badge: 'Fulfillment, Payment & TPRM',
-    format: '3 Unlocked .DOCX Templates + 2 Control Matrices',
-    title: 'Multi-Channel Operations, FMCG Logistics RCM & Vendor Pack',
-    price: '$79 / $189',
-    summary:
-      'Three unlocked Word assessment templates—UAE Commissary & Kitchen Operations Evaluation (15 pages), PCI DSS v4.0 Multi-Channel Scoping (12 pages), and SOC 2 Readiness & Vendor Section IV Exception Review (14 pages)—plus the FMCG Logistics RCM.',
-    gumroadUrl: 'https://majidmumtaz.gumroad.com/l/ops-logistics-vendor-pack',
-    gumroadLabel: 'License Ops & Vendor Pack ($79 / $189)',
-    overviewFile: 'UAE_Operations_Evaluation_Template_Overview.md',
-    featured: false,
-  },
-];
-
 function fileMeta(doc: any) {
   const name = doc.filename ? doc.filename.toUpperCase() : '';
   if (doc.id === 'doc-039') return { unit: 'file', kind: '18-FILE SUITE + OVERVIEW' };
   if (doc.id === 'doc-047') return { unit: 'asset', kind: '16-ASSET SUITE + OVERVIEW' };
-  if (doc.id === 'doc-046' || doc.id === 'doc-045' || doc.id === 'doc-044') return { unit: 'sheet', kind: 'COMMERCIAL SUITE MODEL' };
-  if (doc.id === 'doc-040' || doc.id === 'doc-041') return { unit: 'tab', kind: 'COMMERCIAL MODEL (OVERVIEW)' };
-  if (doc.id === 'doc-043') return { unit: 'tab', kind: 'COMMERCIAL MODEL (OVERVIEW)' };
+  if (doc.id === 'doc-046' || doc.id === 'doc-045' || doc.id === 'doc-044') return { unit: 'sheet', kind: 'ARCHITECTURE OVERVIEW' };
+  if (doc.id === 'doc-040' || doc.id === 'doc-041') return { unit: 'tab', kind: 'TECHNICAL MODEL (OVERVIEW)' };
+  if (!isPdfAsset(doc) && doc.id === 'doc-043') return { unit: 'tab', kind: 'TECHNICAL MODEL (OVERVIEW)' };
   if (doc.id === 'doc-038' || doc.id === 'doc-042') return { unit: 'sheet', kind: 'UNLOCKED EXCEL + OVERVIEW' };
   if (name.endsWith('.MD')) return { unit: 'page', kind: 'TECHNICAL GUIDE (.MD)' };
   if (name.endsWith('.DOCX')) return { unit: 'page', kind: 'WORD' };
@@ -130,8 +32,6 @@ function isPdfAsset(doc: any) {
   title="Audit & GRC Resources: Free Models, Frameworks & Suites | Majid Mumtaz"
   description="Download 50+ executive audit tools, unlocked Excel risk models (.xlsx), GIAS 2024 matrices, and GCC regulatory compliance frameworks by Majid Mumtaz (CIA, ACA, FCCA)."
 >
-  <script src="https://gumroad.com/js/gumroad.js" is:inline></script>
-
   <!-- Hero Section -->
   <section class="border-b border-slate-200 bg-white px-4 pt-28 pb-12 md:px-8">
     <div class="mx-auto max-w-6xl">
@@ -144,7 +44,7 @@ function isPdfAsset(doc: any) {
             Frameworks &amp; working models.
           </h1>
           <p class="mt-6 max-w-2xl text-base leading-relaxed text-slate-600">
-            Diagnostic checklists, sector risk reports, and research papers (<code class="font-mono text-xs text-slate-800">.pdf</code>) download in one click. Commercial execution suites—live Excel registries (<code class="font-mono text-xs text-slate-800">.xlsx</code>) and editable Word policies (<code class="font-mono text-xs text-slate-800">.docx</code>)—are licensed via Gumroad, with full architectural overviews (<code class="font-mono text-xs text-slate-800">.md</code>) provided free.
+            Diagnostic checklists, sector risk reports, and research papers (<code class="font-mono text-xs text-slate-800">.pdf</code>) alongside architectural overviews (<code class="font-mono text-xs text-slate-800">.md</code>) for Excel registries (<code class="font-mono text-xs text-slate-800">.xlsx</code>) and editable Word policies (<code class="font-mono text-xs text-slate-800">.docx</code>). Direct access is available upon request.
           </p>
         </div>
 
@@ -152,12 +52,12 @@ function isPdfAsset(doc: any) {
           <p class="text-xs font-medium uppercase tracking-widest text-slate-500">Access</p>
           <div class="mt-4 space-y-4 text-sm leading-relaxed text-slate-600">
             <div class="border-b border-slate-200 pb-4">
-              <p class="font-semibold text-slate-900">Open Briefings (28 Free PDFs)</p>
-              <p class="mt-1">Zero email gates on diagnostic checklists, SOX/ICFR guides, fraud red-flag handbooks, and AI benchmark research.</p>
+              <p class="font-semibold text-slate-900">Open Briefings (PDFs)</p>
+              <p class="mt-1">Diagnostic checklists, SOX/ICFR guides, fraud red-flag handbooks, and AI benchmark research available on request.</p>
             </div>
             <div>
-              <p class="font-semibold text-slate-900">Commercial Suites (5 Bundles)</p>
-              <p class="mt-1">Unlocked <code class="font-mono text-xs">.xlsx</code> models and <code class="font-mono text-xs">.docx</code> templates, licensed directly on <a href="https://majidmumtaz.gumroad.com" target="_blank" rel="noopener noreferrer" class="font-semibold text-slate-900 underline underline-offset-4">Gumroad</a>.</p>
+              <p class="font-semibold text-slate-900">Architecture Overviews (.MD)</p>
+              <p class="mt-1">Technical specifications for <code class="font-mono text-xs">.xlsx</code> models and <code class="font-mono text-xs">.docx</code> frameworks, with working files shared via <a href={`${base}contact/`} class="font-semibold text-slate-900 underline underline-offset-4">Request Access</a>.</p>
             </div>
           </div>
         </div>
@@ -174,7 +74,7 @@ function isPdfAsset(doc: any) {
           Free diagnostic PDFs &amp; individual template overviews.
         </h2>
         <p class="mt-3 max-w-3xl text-sm leading-7 text-[color:var(--text-secondary)]">
-          All 28 <code class="font-mono text-xs">.pdf</code> checklists, handbooks, and research papers download immediately in one click. Cards linked to a commercial execution bundle include a secondary option to license the full editable toolkit.
+          Diagnostic <code class="font-mono text-xs">.pdf</code> checklists, handbooks, research papers, and <code class="font-mono text-xs">.md</code> architecture overviews across internal audit, fraud, and governance. Use <strong class="font-semibold text-slate-900">Request Access</strong> on any card for full working templates or advisory inquiries.
         </p>
       </div>
 
@@ -298,16 +198,6 @@ function isPdfAsset(doc: any) {
                     >
                       Request Access
                     </a>
-                    {doc.gumroadUrl && (
-                      <a
-                        href={doc.gumroadUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        class="btn-primary self-start text-[11px] font-black uppercase tracking-wider inline-flex items-center gap-1.5"
-                      >
-                        {doc.gumroadLabel ?? 'Get Commercial Kit'}
-                      </a>
-                    )}
                     {doc.internalUrl && (
                       <a
                         href={`${base}${doc.internalUrl}`}
@@ -319,16 +209,6 @@ function isPdfAsset(doc: any) {
                   </>
                 ) : doc.filename && doc.filename.toLowerCase().endsWith('.md') ? (
                   <>
-                    {doc.gumroadUrl && (
-                      <a
-                        href={doc.gumroadUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        class="btn-primary self-start text-[11px] font-black uppercase tracking-wider inline-flex items-center gap-1.5"
-                      >
-                        {doc.gumroadLabel ?? 'License Suite'}
-                      </a>
-                    )}
                     {doc.internalUrl && (
                       <a
                         href={`${base}${doc.internalUrl}`}
@@ -361,16 +241,6 @@ function isPdfAsset(doc: any) {
                     >
                       Request Access
                     </a>
-                    {doc.gumroadUrl && (
-                      <a
-                        href={doc.gumroadUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        class="btn-primary self-start text-[11px] font-black uppercase tracking-wider inline-flex items-center gap-1.5"
-                      >
-                        {doc.gumroadLabel ?? 'Commercial License'}
-                      </a>
-                    )}
                   </>
                 )}
                 {doc.link && (
@@ -402,135 +272,6 @@ function isPdfAsset(doc: any) {
         >
           Reset All Filters
         </button>
-      </div>
-    </div>
-  </section>
-
-  <!-- Commercial Execution Suites & Working Bundles -->
-  <section class="px-4 py-12 md:px-8 border-t border-[color:var(--line-soft)]" id="commercial-suites">
-    <div class="mx-auto max-w-7xl">
-      <div class="mb-8 flex flex-col justify-between gap-4 md:flex-row md:items-end" data-reveal>
-        <div>
-          <span class="eyebrow-label">02 // White-Label Commercial Toolkits</span>
-          <h2 class="mt-3 text-[clamp(1.9rem,4vw,3.3rem)] leading-[1.04] text-slate-900">
-            Commercial execution suites &amp; unlocked working bundles.
-          </h2>
-        </div>
-        <p class="max-w-md text-xs leading-6 text-[color:var(--text-secondary)]">
-          Every bundle includes a free downloadable <code class="font-mono text-[11px]">_Overview.md</code> specification detailing exact worksheet tabs, document schemas, and root-cause diagnostics before you license.
-        </p>
-      </div>
-
-      <!-- Flagship Suite Banner Card -->
-      {commercialBundles.filter((b) => b.featured).map((flagship) => (
-        <div
-          class="mb-6 rounded-lg border-2 border-[#c7964c] bg-[#181512] p-7 text-white shadow-xl md:p-9"
-          data-reveal
-        >
-          <div class="grid gap-6 lg:grid-cols-[1.5fr_0.8fr] lg:items-center">
-            <div>
-              <div class="flex flex-wrap items-center gap-3">
-                <span class="rounded-full bg-[#c7964c]/20 px-3 py-1 text-[10px] font-black uppercase tracking-[0.22em] text-slate-200">
-                  {flagship.badge}
-                </span>
-                <span class="font-mono text-xs text-white/60">{flagship.format}</span>
-              </div>
-              <h3 class="mt-4 text-2xl font-black text-white md:text-3xl">
-                {flagship.title}
-              </h3>
-              <p class="mt-3 text-sm leading-7 text-white/76">
-                {flagship.summary}
-              </p>
-            </div>
-
-            <div class="flex flex-col items-start justify-between gap-4 border-t border-white/10 pt-5 lg:items-end lg:border-l lg:border-t-0 lg:pl-8 lg:pt-0">
-              <div>
-                <div class="text-[10px] font-mono uppercase tracking-widest text-white/55">Commercial License</div>
-                <div class="mt-1 text-3xl font-black text-slate-200">{flagship.price} <span class="text-xs font-normal text-white/60">USD</span></div>
-              </div>
-              <div class="flex flex-wrap items-center gap-3">
-                <a
-                  href={flagship.gumroadUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="btn-primary text-xs font-black uppercase tracking-wider"
-                >
-                  {flagship.gumroadLabel}
-                </a>
-                {flagship.internalUrl && (
-                  <a
-                    href={flagship.internalUrl}
-                    class="btn-secondary-light text-xs font-black uppercase tracking-wider"
-                  >
-                    {flagship.internalLabel}
-                  </a>
-                )}
-                {flagship.overviewFile && (
-                  <a
-                    href={`${base}contact/`}
-                    class="text-xs font-bold text-slate-200 underline underline-offset-4 hover:text-white"
-                  >
-                    Request Access
-                  </a>
-                )}
-              </div>
-            </div>
-          </div>
-        </div>
-      ))}
-
-      <!-- 4 Domain Execution Bundles Grid -->
-      <div class="grid grid-cols-1 gap-5 md:grid-cols-2">
-        {commercialBundles.filter((b) => !b.featured).map((bundle, idx) => (
-          <div
-            class="rounded-lg border border-slate-200 bg-white flex flex-col justify-between rounded-lg p-7"
-            data-reveal
-            data-reveal-delay={String((idx % 2) + 1)}
-          >
-            <div>
-              <div class="flex flex-wrap items-center justify-between gap-2">
-                <span class="rounded-full bg-[#0f172a]/10 px-3 py-1 text-[10px] font-black uppercase tracking-[0.22em] text-slate-600">
-                  {bundle.badge}
-                </span>
-                <span class="font-mono text-[11px] font-bold text-slate-900">{bundle.price} USD</span>
-              </div>
-              <h3 class="mt-4 text-xl font-black leading-snug text-slate-900">
-                {bundle.title}
-              </h3>
-              <div class="mt-1.5 font-mono text-[11px] text-slate-500">
-                {bundle.format}
-              </div>
-              <p class="mt-3 text-sm leading-7 text-[color:var(--text-secondary)]">
-                {bundle.summary}
-              </p>
-            </div>
-
-            <div class="mt-6 flex flex-wrap items-center gap-3 border-t border-[color:var(--line-soft)] pt-5">
-              <a
-                href={bundle.gumroadUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                class="btn-primary text-[11px] font-black uppercase tracking-wider"
-              >
-                {bundle.gumroadLabel}
-              </a>
-              {bundle.internalUrl && (
-                <a
-                  href={bundle.internalUrl}
-                  class="btn-secondary text-[11px] font-black uppercase tracking-wider"
-                >
-                  {bundle.internalLabel}
-                </a>
-              )}
-              <a
-                href={`${base}contact/`}
-                class="text-xs font-bold text-slate-900 underline underline-offset-4 hover:text-slate-600"
-              >
-                Request Access
-              </a>
-            </div>
-          </div>
-        ))}
       </div>
     </div>
   </section>

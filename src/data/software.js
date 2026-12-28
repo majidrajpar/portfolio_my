@@ -6,17 +6,15 @@ export const software = [
     description: 'A production-grade, macro-free 10-tab institutional Excel model covering 35 granular audit procedures across 7 operational domains (Raw Paper Logistics, Corrugator Wet/Dry End, Converting & Printing, Scrap Baling & Mass Balance, Tooling & Asset Longevity, Warehouse & Dispatch, Boiler House & EHS Continuity). Connects trench-level sensor and PLC feeds directly to 5 Fiduciary Assurance Pillars with an automated Critical Override Governance Protocol.',
     category: 'Fieldwork Workbench',
     techStack: ['10 Excel (.xlsx) Tabs', '442 Active Formulas', 'Deterministic Telemetry', 'Mass Balance Auditing', 'Critical Override Protocol'],
-    gumroadUrl: 'https://majidmumtaz.gumroad.com/l/packaging-plant-audit-model',
     downloadUrl: '/downloads/Packaging_Plant_Audit_Master_Model_Overview.md',
     downloadLabel: 'Download Overview (.md)',
     isPublic: true,
-    status: 'Institutional Model · $69 / $129 / $249',
+    status: 'Institutional Model',
     keyFeatures: [
       'Self-contained 10-tab workbook with 442 formula cells, dynamic cross-sheet aggregation, and zero macro dependencies',
       '35 granular audit test procedures across 7 operational domains from inbound weighbridge RS-232 feeds to high-pressure steam boilers',
       'Five Fiduciary Assurance Pillars: Margin Truthfulness, Asset Longevity, Mass Balance & Anti-Theft, Catastrophic Continuity, Customer Spec Integrity',
-      'Automated Critical Override Governance Protocol: mathematically collapses Overall Opinion upon any Ineffective Critical control failure',
-      'Tiered commercial licensing via Gumroad: Single Plant ($69), Enterprise Multi-Plant ($129), and Commercial Advisory Rights ($249)'
+      'Automated Critical Override Governance Protocol: mathematically collapses Overall Opinion upon any Ineffective Critical control failure'
     ]
   },
   {
@@ -26,11 +24,10 @@ export const software = [
     description: 'A production-grade, macro-free 8-sheet Excel model analyzing raw POS electronic journal exports. Detects post-settlement voids, pre-tender item cancellations, off-hours no-sale drawer kicks, and supervisor PIN concurrency anomalies. Features a ranked cashier risk scorecard and prioritized CCTV investigation queue.',
     category: 'Fieldwork Workbench',
     techStack: ['8 Excel (.xlsx) Sheets', '2,009 Active Formulas', 'Deterministic Forensic Engines', 'Z-Score Anomaly Benchmarking', 'CCTV Video Queue'],
-    gumroadUrl: 'https://majidmumtaz.gumroad.com/l/pos-cashier-till-fraud-detector',
     downloadUrl: '/downloads/POS_Cashier_Till_Fraud_Detector_Overview.md',
     downloadLabel: 'Download Overview (.md)',
     isPublic: true,
-    status: 'Institutional Model · $69 / $189',
+    status: 'Institutional Model',
     keyFeatures: [
       '4 automated forensic engines: Post-settlement void latency, pre-tender item cancellations, no-sale kicks, supervisor PIN concurrency',
       '2,009 active formula cells running strictly on native Excel formulas with zero macro security dependencies',
@@ -46,11 +43,10 @@ export const software = [
     description: 'Replaces retrospective 20-invoice samples with 100% population testing across Split POs, Dormant Vendor resuscitation, 7-layer duplicate invoice string normalization, Off-hours journal entries, and Round-sum advisory fees. Paired with a 715-row synthetic corporate stress pack and ERP data request specifications.',
     category: 'Fieldwork Workbench',
     techStack: ['9 Excel (.xlsx) Tabs', '715-Row Stress Pack', '5 ERP Exception Engines', 'Automated EBITDA Quantification', 'IT Data Request Spec'],
-    gumroadUrl: 'https://majidmumtaz.gumroad.com/l/ccm-anomaly-field-toolkit',
     downloadUrl: '/downloads/Auditor_Anomaly_Testing_Template_Overview.md',
     downloadLabel: 'Download Overview (.md)',
     isPublic: true,
-    status: 'Field Toolkit · $39 / $99',
+    status: 'Field Toolkit',
     keyFeatures: [
       '5 deterministic exception engines testing 100% of subledger records with automated EBITDA exposure quantification',
       'Audit Stress Test Data Pack with 715 synthetic corporate transactions and 205 benchmarked exception ground truths',
@@ -66,16 +62,14 @@ export const software = [
     description: 'A complete white-label Enterprise Risk Management (ERM) and Continuous Controls Monitoring (CCM) toolkit for multi-brand cloud kitchens, QSR networks, and food-tech operators. Replaces sample-based compliance checks with 100% population 3-way delivery aggregator remittance matching (FI-002), theoretical-vs-actual BOM recipe yield telemetry (OP-003), and unannounced physical line-walk verification.',
     category: 'Fieldwork Workbench',
     techStack: ['7 Excel (.xlsx) Engines', '7 Word (.docx) Packs', 'COSO ERM / ISO 31000', '3-Way O2C CCM', 'BOM Yield Telemetry'],
-    gumroadUrl: 'https://majidmumtaz.gumroad.com/l/erm-ccm-suite',
     internalUrl: '/contact/',
     internalLabel: 'Suite Inventory & Tiers',
     isPublic: true,
-    status: 'Commercial Suite · $169 / $399',
+    status: 'Governance Architecture',
     keyFeatures: [
       '18 unlocked working files: Board ERM Policy, 12-Month Implementation Manual, 7 Excel registries, and 5 executive reporting packs',
       'Automated 3-way Order-to-Cash delivery aggregator remittance & refund deduction reconciliation schema (FI-002 / FI-KRI-06)',
-      'Theoretical-vs-actual recipe BOM inventory yield tracking and rebalanced kitchen KPI scorecards (OP-003 / OPS-KRI-06)',
-      'Two-tier licensing via Gumroad: Standard Single-Entity ($169) and Enterprise Multi-Entity & Advisory ($399)'
+      'Theoretical-vs-actual recipe BOM inventory yield tracking and rebalanced kitchen KPI scorecards (OP-003 / OPS-KRI-06)'
     ]
   },
   {

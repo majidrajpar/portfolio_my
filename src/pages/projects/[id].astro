@@ -64,7 +64,7 @@ const relatedLines = [
     ? { href: `${base}tools/${project.relatedTool}/`, label: relatedLabels[project.id]?.tool }
     : null,
   project.relatedBuild && buildRecord
-    ? { href: buildRecord.gumroadUrl || buildRecord.githubUrl || `${base}software/`, label: relatedLabels[project.id]?.build, external: true }
+    ? { href: buildRecord.githubUrl || `${base}software/`, label: relatedLabels[project.id]?.build, external: Boolean(buildRecord.githubUrl) }
     : null,
   project.relatedCase
     ? { href: `${base}projects/${project.relatedCase}/`, label: relatedLabels[project.id]?.case }
@@ -87,7 +87,7 @@ const jsonLd = {
         '@type': 'Person',
         'name': 'Majid Mumtaz',
         'url': 'https://majidrajpar.github.io/portfolio_my/#person',
-        'jobTitle': 'Director of Internal Audit & Risk Advisory',
+        'jobTitle': 'Director / Head of Internal Audit | ICFR, ERM & GRC',
       },
       'publisher': {
         '@type': 'Organization',
