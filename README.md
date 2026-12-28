@@ -1,4 +1,4 @@
-# Majid Mumtaz — Internal Audit & Forensic Analytics Portfolio
+# Majid Mumtaz: Internal Audit & Forensic Analytics Portfolio
 
 [![Live Site](https://img.shields.io/badge/Live-majidrajpar.github.io%2Fportfolio__my-0f172a?style=flat-square)](https://majidrajpar.github.io/portfolio_my)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square)](LICENSE)
@@ -7,7 +7,7 @@ Live site: [majidrajpar.github.io/portfolio_my](https://majidrajpar.github.io/po
 
 ## Overview
 
-Source code for the portfolio and browser-based audit diagnostics of Majid Mumtaz (CIA, ACA, FCCA, GRCP), Director of Internal Audit & Risk Advisory. Rather than a static CV, the site hosts interactive client-side tools for audit automation, document comparison, and transaction risk scoring.
+Source code for the portfolio and browser-based audit diagnostics of Majid Mumtaz (`Dubai, UAE · ACA (ICAEW), FCCA, CIA · Corporate Internal Audit`), targeting **Director / Head of Internal Audit | ICFR, ERM & GRC** mandates and currently serving as **Director of Internal Audit & Risk Advisory** at Veritux Consulting Network. Rather than a static CV, the site hosts interactive client-side tools for audit automation, document comparison, and transaction risk scoring.
 
 Built with Astro 5, React 19, and Tailwind CSS 4.
 
@@ -179,7 +179,9 @@ A benchmark comparing four multi-agent orchestration frameworks (plain-Python Bl
 ## 👥 Profile & Contact
 
 * **Executive Name:** Majid Mumtaz
-* **Position:** Director of Internal Audit & Risk Advisory
+* **Identity Anchor:** Dubai, UAE · ACA (ICAEW), FCCA, CIA · Corporate Internal Audit
+* **Headline Framing:** Director / Head of Internal Audit | ICFR, ERM & GRC
+* **Current Role:** Director of Internal Audit & Risk Advisory (Veritux Consulting Network)
 * **LinkedIn:** [majid-m-4b097118](https://www.linkedin.com/in/majid-m-4b097118/)
 
 ---
