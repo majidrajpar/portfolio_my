@@ -1,5 +1,24 @@
 export const software = [
   {
+    id: 'audit-standards-slm',
+    name: 'Audit Standards SLM (Local LoRA + BM25 RAG)',
+    tagline: 'Offline 531 MB Qwen2.5-0.5B small language model grounded in the 2024 Global Internal Audit Standards.',
+    description: 'An end-to-end local AI pipeline fine-tuned with LoRA on 4 GB VRAM, quantized to Q8_0 GGUF for Ollama, and paired with a zero-dependency Python stdlib BM25 retriever (CLI and Web UI). Keeps confidential audit queries completely offline while grounding citations in extracted Requirements and Essential Conditions. Independent engineering project, not affiliated with or endorsed by The IIA.',
+    category: 'Audit Intelligence',
+    techStack: ['Qwen2.5-0.5B LoRA', 'Q8_0 GGUF (531 MB)', 'Ollama', 'Zero-Dep BM25 RAG', 'Python 3.10+ Stdlib'],
+    githubUrl: 'https://github.com/majidrajpar/audit-standards-slm',
+    downloadUrl: 'https://ollama.com/majid1234/audit-standards-slm',
+    downloadLabel: 'Pull on Ollama (531 MB)',
+    isPublic: true,
+    status: 'Open Source',
+    keyFeatures: [
+      'Local LoRA fine-tuning pipeline (PEFT + CUDA PyTorch) tailored for 4 GB consumer GPUs',
+      'Quantized 531 MB Q8_0 GGUF published to Ollama (ollama pull majid1234/audit-standards-slm)',
+      'Zero-dependency audit_rag_app.py (CLI + local Web UI) using pure-Python BM25 over Standards KB',
+      'Strict local execution with zero cloud API calls or external telemetry'
+    ]
+  },
+  {
     id: 'packaging-plant-audit-model',
     name: 'Industrial Packaging Plant Audit Master Model',
     tagline: '100% continuous controls monitoring & yield analytics model for corrugated manufacturing.',
